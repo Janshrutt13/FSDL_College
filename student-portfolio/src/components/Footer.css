@@ -1,0 +1,27 @@
+.footer {
+  padding: var(--spacing-lg) var(--spacing-lg);
+  border-top: 1px solid var(--border);
+  background: rgba(15, 23, 42, 0.5);
+  backdrop-filter: blur(10px);
+  margin-top: auto;
+}
+
+.footer p {
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: var(--spacing-md) var(--spacing-md);
+  }
+
+  .footer p {
+    font-size: 0.8125rem;
+  }
+}

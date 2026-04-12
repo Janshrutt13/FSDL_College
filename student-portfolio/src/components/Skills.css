@@ -1,0 +1,108 @@
+.skills {
+  padding: var(--spacing-2xl) var(--spacing-lg);
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.skills h2 {
+  font-size: clamp(1.875rem, 5vw, 2.25rem);
+  font-weight: 700;
+  margin-bottom: var(--spacing-lg);
+  color: var(--text-primary);
+  letter-spacing: -0.01em;
+  position: relative;
+  padding-bottom: var(--spacing-md);
+}
+
+.skills h2::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent), transparent);
+  border-radius: 2px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--spacing-lg);
+}
+
+.skill-category {
+  padding: var(--spacing-lg);
+  background: rgba(100, 116, 139, 0.08);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  transition: all 0.3s ease;
+}
+
+.skill-category:hover {
+  background: rgba(100, 116, 139, 0.15);
+  border-color: var(--accent);
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(249, 115, 22, 0.1);
+}
+
+.skill-category h3 {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: var(--spacing-md);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.skill-category ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.skill-category li {
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+  font-weight: 400;
+  padding-left: var(--spacing-md);
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.skill-category li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  opacity: 0;
+  transition: all 0.3s ease;
+  transform: translateX(-4px);
+}
+
+.skill-category:hover li::before {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.skill-category li:hover {
+  color: var(--text-primary);
+  padding-left: calc(var(--spacing-md) + 4px);
+}
+
+@media (max-width: 768px) {
+  .skills {
+    padding: var(--spacing-xl) var(--spacing-md);
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: var(--spacing-md);
+  }
+
+  .skill-category {
+    padding: var(--spacing-md);
+  }
+}
