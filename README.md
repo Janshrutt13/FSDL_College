@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MERN Stack Management Systems
 
 A full-stack MERN application with CRUD operations for four management systems:
@@ -152,3 +153,6 @@ All collections use MongoDB with the following structure:
 - The frontend expects the backend to run on `http://localhost:5000`
 - All unique fields (rollNo, isbn, employeeId, phoneNumber) must be unique in the database
 - Dates are stored in ISO format in MongoDB
+=======
+THIS IS FSDL LABORATORY ASSIGNEMENTS FOR COLLEGE PURPOSES
+>>>>>>> 5aa2d79607c956778f2b06517de4e409db24cdbf
